@@ -1,0 +1,24 @@
+# Python / Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets & Caches (large binary files; download via training/dataset_downloader.py)
+dataset_odir4/
+dataset_fundus10/
+dataset/
+*.parquet
+
+# Node / Vite Frontend
+frontend/node_modules/
+frontend/dist/
+.env
+.env.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
